@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CATACUTAN_IT201WM_LABACT2", "CATACUTAN_IT201WM_LABACT2\CATACUTAN_IT201WM_LABACT2.csproj", "{91603843-2F56-4977-8831-59E5C724A392}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{91603843-2F56-4977-8831-59E5C724A392}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{91603843-2F56-4977-8831-59E5C724A392}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{91603843-2F56-4977-8831-59E5C724A392}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{91603843-2F56-4977-8831-59E5C724A392}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7BB5125D-13E5-4B42-824F-3063585B02B5}
+	EndGlobalSection
+EndGlobal
